@@ -1,0 +1,20 @@
+# --- PDFs are local-only (repo is public; copyrighted material) ---
+papers/**/*.pdf
+papers/**/*.PDF
+
+# --- OS junk ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editor / tooling ---
+.vscode/
+.idea/
+*.bak
+*.tmp
+~$*
+
+# --- Python (if scripts are added later) ---
+__pycache__/
+*.pyc
+.venv/
